@@ -8,7 +8,7 @@ package com.example.license
  */
 object RemoteLicenseConfig {
   private const val SHEET_LICENSE_WEB_APP_URL =
-    "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE"
+    "https://script.google.com/macros/s/AKfycbzxuupUwzOMLUafgFG7yy9TIHyqRjN5em7PiVqr0tXOI58nMjIJ7CvcOWBCnMXtN1gJHQ/exec"
 
   @Volatile private var remoteUpdateRequired: Boolean = false
 
